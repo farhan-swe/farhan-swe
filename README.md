@@ -1,30 +1,45 @@
-<!-- <p align="center"><b>2020 —— now</b></p> -->
- 
-<a href="https://github.com/farhan-swe">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=0C697A&lines=Welcome+to+farhan-swe%27s+github+profile+!" />
-</a>
+<div align="center">
 
-### 💫 Personal Info:
+# Hi there, I'm `farhan-swe` 👋
 
-Engineering high-performance, future-proof applications with a focus on clean architecture, accessibility, and user-centric design. Dedicated to transforming complex requirements into robust digital products. 
+**Software Engineer** focused on building scalable applications, clean architecture, and reliable digital products.
 
-<br>👯 Collaboration: Seeking partnerships for high-impact projects requiring clean architecture and robust Full-Stack engineering. Contact Here!!
-- 📧 **Email:** farhansoftwareengineer34@gmail.com  
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:farhansoftwareengineer34@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/farhan-swe)
 
+</div>
 
-### 💻 farhan-swe's Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+---
 
+### 🧠 About Me
 
-### 📊 farhan-swe's Github Status
-<a href="https://github.com/farhan-swe">
-  <div align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=farhan-swe&hide_border=true" /></div>
- <div align="center"> <img width="58%" align="center" src="https://github-readme-stats.vercel.app/api?username=farhan-swe&show_icons=true&rank_icon=github&hide_border=true&hide_title=true" /></div>
+- 🛠️ **Software Engineering:** Designing and shipping maintainable software with an emphasis on performance, reliability, and clear system boundaries.
+- 🌐 **Full-Stack & Web:** Turning product requirements into responsive interfaces and dependable backend services.
+- ☁️ **Cloud & Tooling:** Comfortable deploying, managing, and iterating across cloud platforms and modern developer workflows.
+- 🤝 **Open to Collaboration:** Always interested in high-impact builds, technical problem-solving, and solid engineering teams.
 
-</a>
+---
 
+### ⚙️ Core Stack
 
-### 🌐 Contact: 
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Cloud & BaaS** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
 
-[![Gmail 1](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:farhansoftwareengineer34@gmail.com )  [![Website](https://img.shields.io/badge/Portfolio-000000?logo=Google-Chrome&logoColor=white)](https://github.com/farhan-swe/)
+---
 
+### 📈 GitHub Activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=farhan-swe&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <br />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=farhan-swe&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+### 📬 Get in Touch
+
+Have a project, role, or technical collaboration in mind? Reach out directly via email at **[farhansoftwareengineer34@gmail.com](mailto:farhansoftwareengineer34@gmail.com)**.
