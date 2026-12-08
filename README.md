@@ -19,7 +19,9 @@
 - 🤝 **Open to Collaboration:** Always interested in high-impact builds, technical problem-solving, and solid engineering teams.
 
 ---
+### 📬 Get in Touch
 
+Have a project, role, or technical collaboration in mind? Reach out directly via email at **[farhansoftwareengineer34@gmail.com](mailto:farhansoftwareengineer34@gmail.com)**.
 ### ⚙️ Core Stack
 
 | Area | Technologies |
@@ -40,6 +42,4 @@
 
 ---
 
-### 📬 Get in Touch
 
-Have a project, role, or technical collaboration in mind? Reach out directly via email at **[farhansoftwareengineer34@gmail.com](mailto:farhansoftwareengineer34@gmail.com)**.
